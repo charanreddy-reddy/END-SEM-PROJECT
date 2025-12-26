@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MentorConnect - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="main-header">
+  <div class="logo">MentorConnect</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="admin.html">Admin</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" style="background-color: black;">
+    <h1 style="color: white;">Online Mentorship & Coaching</h1>
+    <p>Connect with mentors, schedule sessions, and track your personal and professional growth.</p>
+  </section>
+
+  <section class="content">
+    <h2>Mentee: Request a Session</h2>
+    <form id="sessionForm" class="card">
+      <label>
+        Your Name
+        <input type="text" id="menteeName" required>
+      </label>
+      <label>
+        Topic
+        <input type="text" id="topic" required>
+      </label>
+      <label>
+        Preferred Date
+        <input type="date" id="date" required>
+      </label>
+      <button type="submit" class="btn">Request Session</button>
+    </form>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Upcoming Session</h3>
+        <p>No confirmed session yet.</p>
+        <p class="small-text">Once admin matches you with a mentor, details will appear here.</p>
+      </div>
+
+      <div class="card">
+        <h3>Your Progress</h3>
+        <ul class="list">
+          <li>Define mentorship goals.</li>
+          <li>Track completed sessions.</li>
+          <li>Review mentor feedback.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="main-footer">
+  <p>© 2025 All rights reserved to team 21</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
